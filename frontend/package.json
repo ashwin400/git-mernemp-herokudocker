@@ -1,6 +1,7 @@
 {
   "name": "client",
   "version": "0.1.0",
+  "homepage": "https://mydocker-empmern.herokuapp.com/",
   "private": true,
   "dependencies": {
     "@hapi/joi": "^15.0.0",
@@ -23,8 +24,8 @@
     "webpack-sources": "^1.4.3"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
     "heroku-postbuild": "npm run build"
   },
   "browserslist": [
